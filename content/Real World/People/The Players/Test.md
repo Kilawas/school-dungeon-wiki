@@ -1,4 +1,4 @@
 ---
-unlisted: "true"
+"unlisted:": "true"
 ---
 Test file
