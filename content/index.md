@@ -48,4 +48,4 @@ title: School Dungeon Wiki
 
 ## Session Recaps (that kilawa will forget to do) & Updates
 
-* **Session 01** - 
+* **Session 01** —
